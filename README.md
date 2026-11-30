@@ -33,4 +33,7 @@
 |Siena|Mape notīrās|Spēle beidzas, spēlētājs zaud|
 |Kartes Robežas|Mape notīrās|Spēle beidzas, spēlētājs zaud|
 **Ābols** Tad kad spēlētājs saduras ar ābolu, ābols pazūd un uzrodas citā vietā pēc random principa, spēlētājs iegūst punktu un kļūst par vienu lauciņu garāks.
+
 ##E
+
+![image]([https://media.geeksforgeeks.org/wp-content/cdn-uploads/](https://github.com/Fifefigter/Op-cuska-ar-sienam/blob/main/snake.png\))
