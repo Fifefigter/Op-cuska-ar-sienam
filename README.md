@@ -36,4 +36,4 @@
 
 ##E
 
-![image]([https://media.geeksforgeeks.org/wp-content/cdn-uploads/](https://github.com/Fifefigter/Op-cuska-ar-sienam/blob/main/snake.png\))
+![image]([https://github.com/Fifefigter/Op-cuska-ar-sienam/blob/main/snake.png?raw=true])
